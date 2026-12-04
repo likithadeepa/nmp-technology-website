@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --breakpoint-md: 50rem;
+  --font-editorial: 'Manrope', Arial, sans-serif;
+  --bg: #F6F8F3;
+  --fg: #1E261B;
+  --accent: #556B4F;
+}

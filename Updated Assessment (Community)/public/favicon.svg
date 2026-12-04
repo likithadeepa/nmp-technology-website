@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="NMP Technology">
+  <rect x="2" y="2" width="36" height="36" rx="9.5" fill="#355723" />
+  <path d="M9.75 27.5V12.5L19.75 27.5V12.5" fill="none" stroke="#f4f7f0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24.5 14.5L30.25 20L24.5 25.5" fill="none" stroke="#b4d48a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

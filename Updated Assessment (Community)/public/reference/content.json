@@ -1,0 +1,2423 @@
+{
+  "/": [
+    {
+      "title": "Building Technology Solutions for a Smarter Future",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Building Technology Solutions for a Smarter Future"
+        },
+        {
+          "tag": "p",
+          "text": "NMP delivers reliable Technology & Software services, expert consulting, and custom development solutions to help businesses innovate, grow, and achieve their goals."
+        },
+        {
+          "tag": "p",
+          "text": "Explore Our Services →",
+          "href": "https://nmp.technology/services/"
+        }
+      ]
+    },
+    {
+      "title": "Building What’s Next.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Ideas into reality"
+        },
+        {
+          "tag": "p",
+          "text": "A little about us"
+        },
+        {
+          "tag": "h2",
+          "text": "Building What’s Next."
+        },
+        {
+          "tag": "p",
+          "text": "We believe great technology starts with understanding people and their ideas. We partner with businesses to transform challenges into meaningful digital solutions through thoughtful design, smart engineering, and strategic thinking."
+        },
+        {
+          "tag": "p",
+          "text": "From custom software to digital transformation, we bring together creativity and technology to build solutions that make a lasting difference."
+        },
+        {
+          "tag": "p",
+          "text": "Explore More ↗",
+          "href": "#responsibility"
+        },
+        {
+          "tag": "p",
+          "text": "Designed with purpose. Built for progress."
+        }
+      ]
+    },
+    {
+      "title": "Understanding first. Technology second.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Why NMP"
+        },
+        {
+          "tag": "h2",
+          "text": "Understanding first. Technology second."
+        },
+        {
+          "tag": "p",
+          "text": "We take the time to understand your operations, challenges and priorities before recommending a solution. That keeps every engagement connected to a clear business purpose."
+        },
+        {
+          "tag": "p",
+          "text": "Designed Around Your Needs"
+        },
+        {
+          "tag": "p",
+          "text": "UNDERSTAND"
+        },
+        {
+          "tag": "h3",
+          "text": "Business-Driven Solutions"
+        },
+        {
+          "tag": "p",
+          "text": "We understand your business challenges and align technology solutions with your goals and priorities."
+        },
+        {
+          "tag": "p",
+          "text": "Strategy Meets Execution"
+        },
+        {
+          "tag": "p",
+          "text": "EXPERTISE"
+        },
+        {
+          "tag": "h3",
+          "text": "Technology Expertise"
+        },
+        {
+          "tag": "p",
+          "text": "Combining strategic technology consulting with hands-on engineering and implementation."
+        },
+        {
+          "tag": "p",
+          "text": "Built to Evolve"
+        },
+        {
+          "tag": "p",
+          "text": "INNOVATE"
+        },
+        {
+          "tag": "h3",
+          "text": "Future-Ready Approach"
+        },
+        {
+          "tag": "p",
+          "text": "Creating adaptable solutions that grow with your business and evolving technology needs."
+        },
+        {
+          "tag": "p",
+          "text": "Beyond Delivery"
+        },
+        {
+          "tag": "p",
+          "text": "COMMIT"
+        },
+        {
+          "tag": "h3",
+          "text": "Commitment & Ownership"
+        },
+        {
+          "tag": "p",
+          "text": "Taking ownership, ensuring transparency and building trusted long-term partnerships."
+        }
+      ]
+    },
+    {
+      "title": "Our Responsibilities",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "What we take on"
+        },
+        {
+          "tag": "h2",
+          "text": "Our Responsibilities"
+        },
+        {
+          "tag": "p",
+          "text": "We deliver reliable technology, strategic guidance, and continuous support to help businesses grow and adapt."
+        },
+        {
+          "tag": "h3",
+          "text": "Technology That Works for Your Business"
+        },
+        {
+          "tag": "p",
+          "text": "We deliver dependable, secure, and scalable technology solutions that solve real business challenges. Through quality engineering and reliable support, we help businesses improve productivity and build digital foundations for long-term growth."
+        },
+        {
+          "tag": "h3",
+          "text": "Solutions Built Around Your Needs"
+        },
+        {
+          "tag": "p",
+          "text": "Every business has unique requirements. We create tailored digital solutions that align with your goals, simplify complex workflows, and make everyday operations more efficient."
+        },
+        {
+          "tag": "h3",
+          "text": "Commitment Beyond Delivery"
+        },
+        {
+          "tag": "p",
+          "text": "We provide ongoing maintenance, performance optimization, troubleshooting, and technical guidance to keep business systems reliable and effective. Through continuous improvement and responsive support, we help organizations adapt to changing needs and achieve long-term success."
+        }
+      ]
+    },
+    {
+      "title": "Turn friction into forward motion.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Interactive business lens"
+        },
+        {
+          "tag": "p",
+          "text": "Choose your priority"
+        },
+        {
+          "tag": "p",
+          "text": "Modernize"
+        },
+        {
+          "tag": "p",
+          "text": "Apply AI"
+        },
+        {
+          "tag": "p",
+          "text": "Scale"
+        },
+        {
+          "tag": "p",
+          "text": "Build trust"
+        },
+        {
+          "tag": "p",
+          "text": "Modernize"
+        },
+        {
+          "tag": "p",
+          "text": "Apply AI"
+        },
+        {
+          "tag": "p",
+          "text": "Scale"
+        },
+        {
+          "tag": "p",
+          "text": "Build trust"
+        },
+        {
+          "tag": "p",
+          "text": "NMP perspective / Modernize"
+        },
+        {
+          "tag": "h2",
+          "text": "Turn friction into forward motion."
+        },
+        {
+          "tag": "p",
+          "text": "Reimagine products, platforms and processes around how your business needs to work next."
+        },
+        {
+          "tag": "li",
+          "text": "Legacy platform assessment and a clear modernization roadmap"
+        },
+        {
+          "tag": "li",
+          "text": "Incremental re-architecture, so the business keeps running"
+        },
+        {
+          "tag": "li",
+          "text": "Faster, safer releases with modern delivery pipelines"
+        },
+        {
+          "tag": "p",
+          "text": "Start with: A focused platform and process review"
+        },
+        {
+          "tag": "p",
+          "text": "Shape the next move →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Explore engineering services →",
+          "href": "https://nmp.technology/services/"
+        },
+        {
+          "tag": "p",
+          "text": "NMP perspective / Apply AI"
+        },
+        {
+          "tag": "h2",
+          "text": "Make intelligence useful and real."
+        },
+        {
+          "tag": "p",
+          "text": "Move from AI ambition to grounded systems, valuable workflows and measurable outcomes."
+        },
+        {
+          "tag": "li",
+          "text": "Use-case discovery tied to real business value"
+        },
+        {
+          "tag": "li",
+          "text": "LLM, RAG and agentic workflows built on your own data"
+        },
+        {
+          "tag": "li",
+          "text": "Guardrails, evaluation and monitoring from day one"
+        },
+        {
+          "tag": "p",
+          "text": "Start with: An AI opportunity workshop with your team"
+        },
+        {
+          "tag": "p",
+          "text": "Shape the next move →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "See our AI expertise →",
+          "href": "https://nmp.technology/technology/#expertise"
+        },
+        {
+          "tag": "p",
+          "text": "NMP perspective / Scale"
+        },
+        {
+          "tag": "h2",
+          "text": "Grow without adding drag."
+        },
+        {
+          "tag": "p",
+          "text": "Connect systems and create resilient platforms designed for continuous change."
+        },
+        {
+          "tag": "li",
+          "text": "Cloud-native platforms on AWS and Azure"
+        },
+        {
+          "tag": "li",
+          "text": "Event-driven integration across your systems"
+        },
+        {
+          "tag": "li",
+          "text": "Observability and cost control as you grow"
+        },
+        {
+          "tag": "p",
+          "text": "Start with: An architecture and scalability review"
+        },
+        {
+          "tag": "p",
+          "text": "Shape the next move →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "View our architecture approach →",
+          "href": "https://nmp.technology/technology/#architecture"
+        },
+        {
+          "tag": "p",
+          "text": "NMP perspective / Build trust"
+        },
+        {
+          "tag": "h2",
+          "text": "Design confidence into every layer."
+        },
+        {
+          "tag": "p",
+          "text": "Make security, quality and observability part of the engineering system."
+        },
+        {
+          "tag": "li",
+          "text": "Security by design across applications and cloud"
+        },
+        {
+          "tag": "li",
+          "text": "Identity, access and compliance readiness"
+        },
+        {
+          "tag": "li",
+          "text": "Quality engineering with continuous monitoring"
+        },
+        {
+          "tag": "p",
+          "text": "Start with: A security and quality posture review"
+        },
+        {
+          "tag": "p",
+          "text": "Shape the next move →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Explore cybersecurity services →",
+          "href": "https://nmp.technology/services/"
+        }
+      ]
+    },
+    {
+      "title": "Explore our capabilities",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Explore our capabilities"
+        },
+        {
+          "tag": "p",
+          "text": "See how strategy becomes delivery.",
+          "href": "https://nmp.technology/services/"
+        },
+        {
+          "tag": "p",
+          "text": "Connect Us",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Discover More",
+          "href": "https://nmp.technology/services/"
+        }
+      ]
+    }
+  ],
+  "/services": [
+    {
+      "title": "Capability without the handoffs.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Our services / Built around outcomes"
+        },
+        {
+          "tag": "h1",
+          "text": "Capability without the handoffs."
+        },
+        {
+          "tag": "p",
+          "text": "End-to-end technology services and expert consulting to help you innovate, optimize, and grow your business."
+        },
+        {
+          "tag": "p",
+          "text": "Explore All Services →",
+          "href": "#what-we-do"
+        }
+      ]
+    },
+    {
+      "title": "Why Choose NMP",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Business value"
+        },
+        {
+          "tag": "h2",
+          "text": "Why Choose NMP"
+        },
+        {
+          "tag": "h3",
+          "text": "Business Impact & Growth"
+        },
+        {
+          "tag": "p",
+          "text": "Delivering measurable business outcomes that accelerate growth and create lasting value."
+        },
+        {
+          "tag": "h3",
+          "text": "Engineering & Technology Excellence"
+        },
+        {
+          "tag": "p",
+          "text": "Bringing deep technical expertise and industry knowledge to every engagement."
+        },
+        {
+          "tag": "h3",
+          "text": "Excellence in Execution"
+        },
+        {
+          "tag": "p",
+          "text": "Delivering with precision, accountability, and uncompromising quality."
+        },
+        {
+          "tag": "h3",
+          "text": "Strategic Technology Partnership"
+        },
+        {
+          "tag": "p",
+          "text": "Building lasting partnerships through trust, collaboration, and continuous value."
+        }
+      ]
+    },
+    {
+      "title": "What We Do",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Core technology services"
+        },
+        {
+          "tag": "h2",
+          "text": "What We Do"
+        },
+        {
+          "tag": "p",
+          "text": "Six connected capabilities, composed around the business outcome rather than the technology alone."
+        },
+        {
+          "tag": "h3",
+          "text": "AI & Agentic Engineering"
+        },
+        {
+          "tag": "p",
+          "text": "Building intelligence. Engineering possibilities."
+        },
+        {
+          "tag": "p",
+          "text": "Explore →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "h3",
+          "text": "Digital Product Engineering"
+        },
+        {
+          "tag": "p",
+          "text": "Engineering innovation. Delivering excellence."
+        },
+        {
+          "tag": "p",
+          "text": "Explore →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "h3",
+          "text": "Cloud Engineering & Transformation"
+        },
+        {
+          "tag": "p",
+          "text": "Accelerating transformation. Powering growth."
+        },
+        {
+          "tag": "p",
+          "text": "Explore →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "h3",
+          "text": "Data Intelligence & Analytics"
+        },
+        {
+          "tag": "p",
+          "text": "Unlocking insights. Enabling intelligence."
+        },
+        {
+          "tag": "p",
+          "text": "Explore →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "h3",
+          "text": "Cybersecurity & Digital Trust"
+        },
+        {
+          "tag": "p",
+          "text": "Securing innovation. Protecting possibilities."
+        },
+        {
+          "tag": "p",
+          "text": "Explore →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "h3",
+          "text": "Enterprise Integration Engineering"
+        },
+        {
+          "tag": "p",
+          "text": "Connecting ecosystems. Simplifying complexity."
+        },
+        {
+          "tag": "p",
+          "text": "Explore →",
+          "href": "https://nmp.technology/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Professional Services for Real Results",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Professional services"
+        },
+        {
+          "tag": "h2",
+          "text": "Professional Services for Real Results"
+        },
+        {
+          "tag": "p",
+          "text": "Strategic, technology, and operational consulting to solve complex challenges and unlock new opportunities."
+        },
+        {
+          "tag": "p",
+          "text": "Explore consulting →",
+          "href": "https://nmp.technology/consulting/"
+        },
+        {
+          "tag": "p",
+          "text": "Strategy"
+        },
+        {
+          "tag": "p",
+          "text": "Technology"
+        },
+        {
+          "tag": "p",
+          "text": "Operations"
+        }
+      ]
+    },
+    {
+      "title": "Our Services Areas",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Connected advisory and delivery"
+        },
+        {
+          "tag": "h2",
+          "text": "Our Services Areas"
+        },
+        {
+          "tag": "h3",
+          "text": "Business & Technology Strategy"
+        },
+        {
+          "tag": "p",
+          "text": "Defining strategic direction and aligning technology with business ambitions."
+        },
+        {
+          "tag": "h3",
+          "text": "Technology & Engineering Solutions"
+        },
+        {
+          "tag": "p",
+          "text": "Architecting and implementing technology solutions that drive innovation and scale."
+        },
+        {
+          "tag": "h3",
+          "text": "Business Process Optimization"
+        },
+        {
+          "tag": "p",
+          "text": "Streamlining operations and workflows to improve efficiency and performance."
+        },
+        {
+          "tag": "h3",
+          "text": "Digital Transformation & Change"
+        },
+        {
+          "tag": "p",
+          "text": "Enabling technology adoption and sustainable organizational transformation."
+        }
+      ]
+    },
+    {
+      "title": "A Simple, Effective Process",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Our approach"
+        },
+        {
+          "tag": "h2",
+          "text": "A Simple, Effective Process"
+        },
+        {
+          "tag": "h3",
+          "text": "Discover & Strategize"
+        },
+        {
+          "tag": "p",
+          "text": "Understand business priorities, uncover opportunities, and define what matters most."
+        },
+        {
+          "tag": "h3",
+          "text": "Architect & Design"
+        },
+        {
+          "tag": "p",
+          "text": "Transform business objectives into strategic solutions and actionable roadmaps."
+        },
+        {
+          "tag": "h3",
+          "text": "Engineer & Deliver"
+        },
+        {
+          "tag": "p",
+          "text": "Build impactful solutions through agile execution and engineering excellence."
+        },
+        {
+          "tag": "h3",
+          "text": "Optimize & Evolve"
+        },
+        {
+          "tag": "p",
+          "text": "Continuously innovate, improve, and scale to deliver lasting business value."
+        }
+      ]
+    },
+    {
+      "title": "Explore NMP consulting.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "NEED A STRATEGIC LENS?"
+        },
+        {
+          "tag": "h2",
+          "text": "Explore NMP consulting."
+        },
+        {
+          "tag": "p",
+          "text": "Connect Us",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Discover More",
+          "href": "https://nmp.technology/consulting/"
+        }
+      ]
+    }
+  ],
+  "/consulting": [
+    {
+      "title": "Decisions with direction.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Consulting / Strategic advisory"
+        },
+        {
+          "tag": "h1",
+          "text": "Decisions with direction."
+        },
+        {
+          "tag": "p",
+          "text": "Expert advisory and implementation support to solve important business challenges and turn strategy into sustained performance."
+        },
+        {
+          "tag": "p",
+          "text": "Talk to a consultant →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "View industries →",
+          "href": "#industries"
+        }
+      ]
+    },
+    {
+      "title": "Strategy that survives contact with reality.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Where we create clarity"
+        },
+        {
+          "tag": "h2",
+          "text": "Strategy that survives contact with reality."
+        },
+        {
+          "tag": "p",
+          "text": "We combine board-level perspective with technical and operational depth, so recommendations remain practical all the way through implementation."
+        },
+        {
+          "tag": "h3",
+          "text": "Business & Strategic Advisory"
+        },
+        {
+          "tag": "p",
+          "text": "Define priorities, strengthen positioning and build roadmaps for sustainable growth."
+        },
+        {
+          "tag": "h3",
+          "text": "Digital & Technology Strategy"
+        },
+        {
+          "tag": "p",
+          "text": "Align technology, data and innovation with business goals."
+        },
+        {
+          "tag": "h3",
+          "text": "Business Transformation"
+        },
+        {
+          "tag": "p",
+          "text": "Reimagine operating models, processes and capabilities."
+        },
+        {
+          "tag": "h3",
+          "text": "AI Strategy & Advisory"
+        },
+        {
+          "tag": "p",
+          "text": "Identify high-value opportunities and responsible adoption paths."
+        }
+      ]
+    },
+    {
+      "title": "Relevant, real-world perspective.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Industry context"
+        },
+        {
+          "tag": "h2",
+          "text": "Relevant, real-world perspective."
+        },
+        {
+          "tag": "p",
+          "text": "Deep industry understanding helps us recognize constraints faster and design solutions that fit the operating environment."
+        },
+        {
+          "tag": "p",
+          "text": "Hospitality"
+        },
+        {
+          "tag": "p",
+          "text": "Hospitality"
+        },
+        {
+          "tag": "h3",
+          "text": "Effortless guest journeys."
+        },
+        {
+          "tag": "p",
+          "text": "From hotels and resorts to restaurants, cafés and multi-outlet food chains, we modernize booking, ordering, kitchen and guest-facing systems so hospitality businesses deliver consistent service and respond quickly to changing demand."
+        },
+        {
+          "tag": "li",
+          "text": "Booking, property and channel-manager integration"
+        },
+        {
+          "tag": "li",
+          "text": "Restaurant POS, online ordering and kitchen display systems"
+        },
+        {
+          "tag": "li",
+          "text": "Guest apps, table reservations and contactless experiences"
+        },
+        {
+          "tag": "li",
+          "text": "Revenue, occupancy and menu performance insight"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss Hospitality →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "EdTech"
+        },
+        {
+          "tag": "p",
+          "text": "EdTech"
+        },
+        {
+          "tag": "h3",
+          "text": "Learning platforms that scale."
+        },
+        {
+          "tag": "p",
+          "text": "We build reliable, accessible learning products that handle peak enrolment, support every learner and give educators clear insight into progress and engagement."
+        },
+        {
+          "tag": "li",
+          "text": "Scalable LMS and content platforms"
+        },
+        {
+          "tag": "li",
+          "text": "AI-assisted tutoring and assessment"
+        },
+        {
+          "tag": "li",
+          "text": "Learner analytics and reporting"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss EdTech →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "IoT"
+        },
+        {
+          "tag": "p",
+          "text": "IoT"
+        },
+        {
+          "tag": "h3",
+          "text": "Devices that deliver insight."
+        },
+        {
+          "tag": "p",
+          "text": "We connect sensors, devices and edge systems to secure cloud platforms, turning live signals into monitoring, automation and better operational decisions."
+        },
+        {
+          "tag": "li",
+          "text": "Device connectivity and edge computing"
+        },
+        {
+          "tag": "li",
+          "text": "Remote monitoring and alerting"
+        },
+        {
+          "tag": "li",
+          "text": "Secure, scalable IoT platforms"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss IoT →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Retail & Consumer"
+        },
+        {
+          "tag": "p",
+          "text": "Retail & Consumer"
+        },
+        {
+          "tag": "h3",
+          "text": "Every channel, one customer."
+        },
+        {
+          "tag": "p",
+          "text": "From storefront to fulfilment, we help retail and consumer brands unify customer, inventory and order data, so experiences feel personal and margins stay protected."
+        },
+        {
+          "tag": "li",
+          "text": "Unified commerce and omnichannel platforms"
+        },
+        {
+          "tag": "li",
+          "text": "Demand forecasting and inventory intelligence"
+        },
+        {
+          "tag": "li",
+          "text": "Loyalty, personalization and customer analytics"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss Retail & Consumer →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Healthcare"
+        },
+        {
+          "tag": "p",
+          "text": "Healthcare"
+        },
+        {
+          "tag": "h3",
+          "text": "Care, connected and secure."
+        },
+        {
+          "tag": "p",
+          "text": "We help healthcare providers connect clinical and administrative systems securely, reduce manual work for care teams and keep patient data protected end to end."
+        },
+        {
+          "tag": "li",
+          "text": "Interoperable records and system integration"
+        },
+        {
+          "tag": "li",
+          "text": "Patient portals and digital front doors"
+        },
+        {
+          "tag": "li",
+          "text": "Security, privacy and compliance by design"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss Healthcare →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Big Data"
+        },
+        {
+          "tag": "p",
+          "text": "Big Data"
+        },
+        {
+          "tag": "h3",
+          "text": "From data volume to decisions."
+        },
+        {
+          "tag": "p",
+          "text": "We design data platforms that turn large, fast-moving datasets into trusted, timely insight, with the governance and performance enterprises need to rely on them."
+        },
+        {
+          "tag": "li",
+          "text": "Modern data lakes and warehouses"
+        },
+        {
+          "tag": "li",
+          "text": "Real-time pipelines and streaming analytics"
+        },
+        {
+          "tag": "li",
+          "text": "Governance, lineage and data quality"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss Big Data →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Data Migration"
+        },
+        {
+          "tag": "p",
+          "text": "Data Migration"
+        },
+        {
+          "tag": "h3",
+          "text": "Move forward without losing ground."
+        },
+        {
+          "tag": "p",
+          "text": "We plan and run migrations from legacy systems to modern platforms with minimal disruption, validating every step so the business keeps running while the foundations change."
+        },
+        {
+          "tag": "li",
+          "text": "Legacy-to-cloud and platform migrations"
+        },
+        {
+          "tag": "li",
+          "text": "Automated validation and reconciliation"
+        },
+        {
+          "tag": "li",
+          "text": "Zero-downtime cutover planning"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss Data Migration →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Manufacturing"
+        },
+        {
+          "tag": "p",
+          "text": "Manufacturing"
+        },
+        {
+          "tag": "h3",
+          "text": "Smarter plants, steadier output."
+        },
+        {
+          "tag": "p",
+          "text": "We connect shop-floor systems with planning and quality data so operations teams see problems before they become downtime, and leaders can trust the numbers they plan with."
+        },
+        {
+          "tag": "li",
+          "text": "Production visibility across lines and sites"
+        },
+        {
+          "tag": "li",
+          "text": "Predictive maintenance and quality analytics"
+        },
+        {
+          "tag": "li",
+          "text": "ERP, MES and supply-chain integration"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss Manufacturing →",
+          "href": "https://nmp.technology/contact/"
+        }
+      ]
+    },
+    {
+      "title": "See the engineering depth",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "See the engineering depth"
+        },
+        {
+          "tag": "p",
+          "text": "Explore our technology ecosystem.",
+          "href": "https://nmp.technology/technology/"
+        },
+        {
+          "tag": "p",
+          "text": "Connect Us",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Discover More",
+          "href": "https://nmp.technology/technology/"
+        }
+      ]
+    }
+  ],
+  "/technology": [
+    {
+      "title": "Technology that moves business forward.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Technology / Engineering ecosystem"
+        },
+        {
+          "tag": "h1",
+          "text": "Technology that moves business forward."
+        },
+        {
+          "tag": "p",
+          "text": "Modern technologies, advanced tools and disciplined engineering—combined to build scalable, secure and reliable digital experiences."
+        },
+        {
+          "tag": "p",
+          "text": "Explore technologies →",
+          "href": "#architecture"
+        },
+        {
+          "tag": "p",
+          "text": "View the stack →",
+          "href": "#stack"
+        }
+      ]
+    },
+    {
+      "title": "AI that earns its place in your business.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Intelligence in the engineering mix"
+        },
+        {
+          "tag": "h2",
+          "text": "AI that earns its place in your business."
+        },
+        {
+          "tag": "p",
+          "text": "We don’t start with a model. We start with the outcome you need, then apply AI only where it measurably helps: grounded in your data, under human control, and secure by design."
+        },
+        {
+          "tag": "p",
+          "text": "What do you want AI to do?"
+        },
+        {
+          "tag": "p",
+          "text": "Answer faster - Knowledge assistants →"
+        },
+        {
+          "tag": "p",
+          "text": "Automate the busywork - Agentic workflows →"
+        },
+        {
+          "tag": "p",
+          "text": "Decide with foresight - Predictive intelligence →"
+        },
+        {
+          "tag": "p",
+          "text": "Keep data in-house - Private & local AI →"
+        },
+        {
+          "tag": "li",
+          "text": "The challenge Teams lose hours searching documents, tickets and policies for answers that already exist."
+        },
+        {
+          "tag": "li",
+          "text": "How AI helps An assistant that retrieves from your approved sources and answers in plain language, with citations."
+        },
+        {
+          "tag": "li",
+          "text": "Guardrails Answers only from trusted content, shows its sources and respects each user’s permissions."
+        },
+        {
+          "tag": "li",
+          "text": "The outcome Faster, consistent answers for employees and customers, and less time spent searching."
+        },
+        {
+          "tag": "p",
+          "text": "Where it fits"
+        },
+        {
+          "tag": "p",
+          "text": "Employee helpdesk"
+        },
+        {
+          "tag": "p",
+          "text": "Customer support"
+        },
+        {
+          "tag": "p",
+          "text": "Policy & compliance Q&A"
+        },
+        {
+          "tag": "p",
+          "text": "Sales enablement"
+        },
+        {
+          "tag": "p",
+          "text": "Built with"
+        },
+        {
+          "tag": "p",
+          "text": "LLM integration"
+        },
+        {
+          "tag": "p",
+          "text": "RAG"
+        },
+        {
+          "tag": "p",
+          "text": "Vector search"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss this use case →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "li",
+          "text": "The challenge Repetitive, multi-step work moves slowly between people, inboxes and systems."
+        },
+        {
+          "tag": "li",
+          "text": "How AI helps AI agents that read, decide and act across your tools, handing off to people at the right moments."
+        },
+        {
+          "tag": "li",
+          "text": "Guardrails Clear approval steps, full audit trails and strict limits on what each agent is allowed to do."
+        },
+        {
+          "tag": "li",
+          "text": "The outcome Less manual effort and fewer handoff delays, with people focused on judgment, not copy-paste."
+        },
+        {
+          "tag": "p",
+          "text": "Where it fits"
+        },
+        {
+          "tag": "p",
+          "text": "Document & invoice processing"
+        },
+        {
+          "tag": "p",
+          "text": "Ticket triage & routing"
+        },
+        {
+          "tag": "p",
+          "text": "Onboarding workflows"
+        },
+        {
+          "tag": "p",
+          "text": "Report generation"
+        },
+        {
+          "tag": "p",
+          "text": "Built with"
+        },
+        {
+          "tag": "p",
+          "text": "Agentic AI"
+        },
+        {
+          "tag": "p",
+          "text": "Multi-agent systems"
+        },
+        {
+          "tag": "p",
+          "text": "API & workflow integration"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss this use case →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "li",
+          "text": "The challenge Important decisions rely on lagging reports, spreadsheets and gut feel."
+        },
+        {
+          "tag": "li",
+          "text": "How AI helps Models that learn from historical and live data to forecast demand, risk and the next best action."
+        },
+        {
+          "tag": "li",
+          "text": "Guardrails Explainable signals, continuously monitored accuracy and human sign-off on key decisions."
+        },
+        {
+          "tag": "li",
+          "text": "The outcome Earlier, better-informed decisions, with problems spotted before they become costly."
+        },
+        {
+          "tag": "p",
+          "text": "Where it fits"
+        },
+        {
+          "tag": "p",
+          "text": "Demand forecasting"
+        },
+        {
+          "tag": "p",
+          "text": "Predictive maintenance"
+        },
+        {
+          "tag": "p",
+          "text": "Churn & risk scoring"
+        },
+        {
+          "tag": "p",
+          "text": "Anomaly detection"
+        },
+        {
+          "tag": "p",
+          "text": "Built with"
+        },
+        {
+          "tag": "p",
+          "text": "Predictive models"
+        },
+        {
+          "tag": "p",
+          "text": "Data pipelines"
+        },
+        {
+          "tag": "p",
+          "text": "Analytics"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss this use case →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "li",
+          "text": "The challenge Sensitive or regulated data can’t be sent to public AI services."
+        },
+        {
+          "tag": "li",
+          "text": "How AI helps Models deployed inside your own cloud or on-premises, running close to the data they need."
+        },
+        {
+          "tag": "li",
+          "text": "Guardrails Data never leaves your environment, with access controls and logging throughout."
+        },
+        {
+          "tag": "li",
+          "text": "The outcome Useful AI capability with full control of your data and confidence in compliance."
+        },
+        {
+          "tag": "p",
+          "text": "Where it fits"
+        },
+        {
+          "tag": "p",
+          "text": "Healthcare & financial records"
+        },
+        {
+          "tag": "p",
+          "text": "Internal IP & source code"
+        },
+        {
+          "tag": "p",
+          "text": "Regulated documents"
+        },
+        {
+          "tag": "p",
+          "text": "Edge & offline sites"
+        },
+        {
+          "tag": "p",
+          "text": "Built with"
+        },
+        {
+          "tag": "p",
+          "text": "Local AI"
+        },
+        {
+          "tag": "p",
+          "text": "Private cloud deployment"
+        },
+        {
+          "tag": "p",
+          "text": "Security by design"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss this use case →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "li",
+          "text": "Outcome first - We start from the business result, then choose the model, never the other way round."
+        },
+        {
+          "tag": "li",
+          "text": "Grounded in your data - AI works from your trusted sources, so answers and actions reflect your reality."
+        },
+        {
+          "tag": "li",
+          "text": "Human in the loop - People approve what matters. AI assists, accelerates and escalates."
+        },
+        {
+          "tag": "li",
+          "text": "Secure & measured - Privacy, access control and monitoring are designed in, with success tracked against the goal."
+        }
+      ]
+    },
+    {
+      "title": "A connected stack, not a collection of tools.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Technology ecosystem"
+        },
+        {
+          "tag": "h2",
+          "text": "A connected stack, not a collection of tools."
+        },
+        {
+          "tag": "p",
+          "text": "Representative technologies across the delivery lifecycle. We choose what fits the challenge, the architecture and how you operate, then make it work as one system."
+        },
+        {
+          "tag": "li",
+          "text": "End-to-end systems - From discovery and design to build, launch and run."
+        },
+        {
+          "tag": "li",
+          "text": "Architecture-led design - System, solution and enterprise architecture that holds up at scale."
+        },
+        {
+          "tag": "li",
+          "text": "Built to integrate - Apps, data, AI and cloud engineered to work as one."
+        },
+        {
+          "tag": "p",
+          "text": "Build Application engineering Products people rely on 6 technologies"
+        },
+        {
+          "tag": "p",
+          "text": "Think AI & intelligence Intelligence where it pays off 6 technologies"
+        },
+        {
+          "tag": "p",
+          "text": "Run Cloud & infrastructure Platforms that scale safely 6 technologies"
+        },
+        {
+          "tag": "p",
+          "text": "Connect Data & integration Systems that talk to each other 6 technologies"
+        },
+        {
+          "tag": "p",
+          "text": "Build phase"
+        },
+        {
+          "tag": "h3",
+          "text": "Application engineering"
+        },
+        {
+          "tag": "p",
+          "text": "Resilient, maintainable product experiences across web and mobile, engineered for change."
+        },
+        {
+          "tag": "p",
+          "text": "In focus: C# / .NET supports resilient, maintainable product experiences across web and mobile."
+        },
+        {
+          "tag": "p",
+          "text": "Discuss your stack →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "C# C# / .NET"
+        },
+        {
+          "tag": "p",
+          "text": "Ja Java / Spring Boot"
+        },
+        {
+          "tag": "p",
+          "text": "Py Python"
+        },
+        {
+          "tag": "p",
+          "text": "JS JavaScript / TypeScript"
+        },
+        {
+          "tag": "p",
+          "text": "Re React / Next.js"
+        },
+        {
+          "tag": "p",
+          "text": "Fl Flutter / .NET MAUI"
+        },
+        {
+          "tag": "p",
+          "text": "Think phase"
+        },
+        {
+          "tag": "h3",
+          "text": "AI & intelligence"
+        },
+        {
+          "tag": "p",
+          "text": "From LLM integration to agentic workflows and predictive models, applied where it creates practical value."
+        },
+        {
+          "tag": "p",
+          "text": "In focus: LLM Engineering turns models into dependable, governed capabilities inside your products and workflows."
+        },
+        {
+          "tag": "p",
+          "text": "Discuss your stack →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "LLM LLM Engineering"
+        },
+        {
+          "tag": "p",
+          "text": "RAG RAG Systems"
+        },
+        {
+          "tag": "p",
+          "text": "VS Vector Search"
+        },
+        {
+          "tag": "p",
+          "text": "AA Agentic AI"
+        },
+        {
+          "tag": "p",
+          "text": "LA Local AI"
+        },
+        {
+          "tag": "p",
+          "text": "PM Predictive Models"
+        },
+        {
+          "tag": "p",
+          "text": "Run phase"
+        },
+        {
+          "tag": "h3",
+          "text": "Cloud & infrastructure"
+        },
+        {
+          "tag": "p",
+          "text": "Scalable cloud platforms, secure delivery pipelines and dependable day-to-day operations."
+        },
+        {
+          "tag": "p",
+          "text": "In focus: AWS / Azure strengthens scalable platforms, secure delivery, and dependable operations."
+        },
+        {
+          "tag": "p",
+          "text": "Discuss your stack →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "AWS AWS / Azure"
+        },
+        {
+          "tag": "p",
+          "text": "Ku Kubernetes"
+        },
+        {
+          "tag": "p",
+          "text": "IA Infrastructure as Code"
+        },
+        {
+          "tag": "p",
+          "text": "Ob Observability"
+        },
+        {
+          "tag": "p",
+          "text": "DS DevSecOps"
+        },
+        {
+          "tag": "p",
+          "text": "PE Platform Engineering"
+        },
+        {
+          "tag": "p",
+          "text": "Connect phase"
+        },
+        {
+          "tag": "h3",
+          "text": "Data & integration"
+        },
+        {
+          "tag": "p",
+          "text": "Connected systems and trusted data, turned into timely insight for the business."
+        },
+        {
+          "tag": "p",
+          "text": "In focus: Data Pipelines connects systems and turns trusted data into timely business insight."
+        },
+        {
+          "tag": "p",
+          "text": "Discuss your stack →",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "DP Data Pipelines"
+        },
+        {
+          "tag": "p",
+          "text": "ES Event-driven Systems"
+        },
+        {
+          "tag": "p",
+          "text": "API API Engineering"
+        },
+        {
+          "tag": "p",
+          "text": "An Analytics"
+        },
+        {
+          "tag": "p",
+          "text": "IoT IoT"
+        },
+        {
+          "tag": "p",
+          "text": "EI Enterprise Integration"
+        }
+      ]
+    },
+    {
+      "title": "Every layer designed to work together.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Whole-enterprise architecture"
+        },
+        {
+          "tag": "h2",
+          "text": "Every layer designed to work together."
+        },
+        {
+          "tag": "p",
+          "text": "Experience Layer"
+        },
+        {
+          "tag": "p",
+          "text": "Web & Mobile Channels"
+        },
+        {
+          "tag": "p",
+          "text": "Main Topics"
+        },
+        {
+          "tag": "p",
+          "text": "Web & Mobile Channels"
+        },
+        {
+          "tag": "p",
+          "text": "Description"
+        },
+        {
+          "tag": "p",
+          "text": "Responsive Web Apps"
+        },
+        {
+          "tag": "p",
+          "text": "Native Mobile"
+        },
+        {
+          "tag": "p",
+          "text": "Cohesive Omni-channel Interfaces"
+        },
+        {
+          "tag": "p",
+          "text": "Application Layer"
+        },
+        {
+          "tag": "p",
+          "text": "Products • Services • Workflows"
+        },
+        {
+          "tag": "p",
+          "text": "Main Topics"
+        },
+        {
+          "tag": "p",
+          "text": "Products"
+        },
+        {
+          "tag": "p",
+          "text": "Services"
+        },
+        {
+          "tag": "p",
+          "text": "Workflows"
+        },
+        {
+          "tag": "p",
+          "text": "Description"
+        },
+        {
+          "tag": "p",
+          "text": "Modular Products"
+        },
+        {
+          "tag": "p",
+          "text": "Domain Services"
+        },
+        {
+          "tag": "p",
+          "text": "Dependable Business Workflows"
+        },
+        {
+          "tag": "p",
+          "text": "Integration Layer"
+        },
+        {
+          "tag": "p",
+          "text": "APIs • Events • Connectivity"
+        },
+        {
+          "tag": "p",
+          "text": "Main Topics"
+        },
+        {
+          "tag": "p",
+          "text": "APIs"
+        },
+        {
+          "tag": "p",
+          "text": "Events"
+        },
+        {
+          "tag": "p",
+          "text": "Connectivity"
+        },
+        {
+          "tag": "p",
+          "text": "Description"
+        },
+        {
+          "tag": "p",
+          "text": "Secure APIs"
+        },
+        {
+          "tag": "p",
+          "text": "Event-driven Flows"
+        },
+        {
+          "tag": "p",
+          "text": "Resilient Enterprise Connectivity"
+        },
+        {
+          "tag": "p",
+          "text": "Data & Intelligence"
+        },
+        {
+          "tag": "p",
+          "text": "Data • Analytics • AI"
+        },
+        {
+          "tag": "p",
+          "text": "Main Topics"
+        },
+        {
+          "tag": "p",
+          "text": "Data"
+        },
+        {
+          "tag": "p",
+          "text": "Analytics"
+        },
+        {
+          "tag": "p",
+          "text": "AI"
+        },
+        {
+          "tag": "p",
+          "text": "Description"
+        },
+        {
+          "tag": "p",
+          "text": "Trusted Data Products"
+        },
+        {
+          "tag": "p",
+          "text": "Decision Analytics"
+        },
+        {
+          "tag": "p",
+          "text": "Production-ready AI"
+        },
+        {
+          "tag": "p",
+          "text": "Cloud & Infrastructure"
+        },
+        {
+          "tag": "p",
+          "text": "Compute • Containers • Security"
+        },
+        {
+          "tag": "p",
+          "text": "Main Topics"
+        },
+        {
+          "tag": "p",
+          "text": "Compute"
+        },
+        {
+          "tag": "p",
+          "text": "Containers"
+        },
+        {
+          "tag": "p",
+          "text": "Security"
+        },
+        {
+          "tag": "p",
+          "text": "Description"
+        },
+        {
+          "tag": "p",
+          "text": "Scalable Cloud Foundations"
+        },
+        {
+          "tag": "p",
+          "text": "Container Platforms"
+        },
+        {
+          "tag": "p",
+          "text": "Security by Design"
+        }
+      ]
+    },
+    {
+      "title": "Have a technology challenge?",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Have a technology challenge?"
+        },
+        {
+          "tag": "p",
+          "text": "Let’s shape the right next step.",
+          "href": "https://nmp.technology/contact/"
+        },
+        {
+          "tag": "p",
+          "text": "Connect Us",
+          "href": "https://nmp.technology/contact/"
+        }
+      ]
+    }
+  ],
+  "/contact": [
+    {
+      "title": "What are you trying to move forward?",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Contact / Start with the challenge"
+        },
+        {
+          "tag": "h1",
+          "text": "What are you trying to move forward?"
+        },
+        {
+          "tag": "p",
+          "text": "Tell us the problem, not the solution. A relevant NMP specialist will respond within one business day with a useful next step."
+        },
+        {
+          "tag": "p",
+          "text": "Landline"
+        },
+        {
+          "tag": "p",
+          "text": "+91 80 4093 9462",
+          "href": "tel:+918040939462"
+        },
+        {
+          "tag": "p",
+          "text": "Mobile · India"
+        },
+        {
+          "tag": "p",
+          "text": "+91 63649 21997",
+          "href": "tel:+916364921997"
+        },
+        {
+          "tag": "p",
+          "text": "Singapore"
+        },
+        {
+          "tag": "p",
+          "text": "+65 9165 5825",
+          "href": "tel:+6591655825"
+        },
+        {
+          "tag": "p",
+          "text": "Write to us"
+        },
+        {
+          "tag": "p",
+          "text": "connect@nmp.technology",
+          "href": "mailto:connect@nmp.technology"
+        },
+        {
+          "tag": "p",
+          "text": "Message received"
+        },
+        {
+          "tag": "h2",
+          "text": "What are you trying to move forward?"
+        },
+        {
+          "tag": "p",
+          "text": "A member of our team will review your challenge and reply within one business day."
+        },
+        {
+          "tag": "p",
+          "text": "Send another message →"
+        }
+      ]
+    },
+    {
+      "title": "Clarity from the first response.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "What happens next"
+        },
+        {
+          "tag": "h2",
+          "text": "Clarity from the first response."
+        },
+        {
+          "tag": "p",
+          "text": "First response"
+        },
+        {
+          "tag": "p",
+          "text": "≤ 1 day"
+        },
+        {
+          "tag": "p",
+          "text": "Clear next step"
+        },
+        {
+          "tag": "li",
+          "text": "We confirm - Your message reaches our team straight away."
+        },
+        {
+          "tag": "li",
+          "text": "A consultant reviews - Someone with relevant experience reads your request."
+        },
+        {
+          "tag": "li",
+          "text": "We reply - Within one business day, with questions or a call slot."
+        },
+        {
+          "tag": "li",
+          "text": "We plan together - A short call to understand scope, then a clear proposal."
+        }
+      ]
+    },
+    {
+      "title": "Start with a question.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Ask NMP / Guided answers"
+        },
+        {
+          "tag": "h2",
+          "text": "Start with a question."
+        },
+        {
+          "tag": "p",
+          "text": "Describe what you need in your own words. Our answer guide will connect you with the most relevant information."
+        },
+        {
+          "tag": "p",
+          "text": "How quickly will you reply?→"
+        },
+        {
+          "tag": "p",
+          "text": "Can you modernize an existing platform?→"
+        },
+        {
+          "tag": "p",
+          "text": "How does an engagement start?→"
+        },
+        {
+          "tag": "p",
+          "text": "NMP answer guide"
+        },
+        {
+          "tag": "p",
+          "text": "Ready to help"
+        },
+        {
+          "tag": "p",
+          "text": "Grounded in our services"
+        },
+        {
+          "tag": "p",
+          "text": "Most relevant answer"
+        },
+        {
+          "tag": "p",
+          "text": "Discuss your challenge →",
+          "href": "#contact-form"
+        },
+        {
+          "tag": "p",
+          "text": "Frequently asked"
+        },
+        {
+          "tag": "p",
+          "text": "What kinds of challenges can NMP help with?+"
+        },
+        {
+          "tag": "p",
+          "text": "NMP helps organizations apply AI with purpose, modernize digital products and platforms, transform cloud and infrastructure, strengthen data and analytics, improve cybersecurity, and connect complex enterprise systems."
+        },
+        {
+          "tag": "p",
+          "text": "How quickly will your team respond?+"
+        },
+        {
+          "tag": "p",
+          "text": "A relevant NMP specialist will review your message and respond within one business day, usually with a few focused questions or a suggested time for a short call."
+        },
+        {
+          "tag": "p",
+          "text": "Do I need a detailed project brief?+"
+        },
+        {
+          "tag": "p",
+          "text": "No. Start with the business goal, friction, or opportunity. We prefer to understand the problem before prescribing a solution, and we can shape the scope together."
+        },
+        {
+          "tag": "p",
+          "text": "Can NMP support an existing product or platform?+"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We can assess and improve an existing product, platform, cloud environment, data estate, or integration landscape—not only build something new."
+        },
+        {
+          "tag": "p",
+          "text": "How does a typical engagement begin?+"
+        },
+        {
+          "tag": "p",
+          "text": "After an initial review, we arrange a short discovery conversation to clarify goals, constraints, and context. From there, we recommend a practical next step and, when appropriate, a clear proposal."
+        },
+        {
+          "tag": "p",
+          "text": "Where is NMP based and when are you available?+"
+        },
+        {
+          "tag": "p",
+          "text": "NMP is based at 412, Wing A, Carlton Towers, Old Airport Road, Bangalore 560008, India, and can also be reached in Singapore on +65 9165 5825. The team is available Monday through Friday, 9:30 AM–6:30 PM IST (UTC+5:30). Call +91 80 4093 9462 or email connect@nmp.technology."
+        }
+      ]
+    },
+    {
+      "title": "Bangalore, India",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Headquarters"
+        },
+        {
+          "tag": "h2",
+          "text": "Bangalore, India"
+        },
+        {
+          "tag": "p",
+          "text": "412, Wing A, Carlton Towers, No 1, Old Airport Road, Bangalore - 560008, India"
+        },
+        {
+          "tag": "p",
+          "text": "Mon–Fri · 9:30 AM – 6:30 PM IST (UTC+5:30)"
+        },
+        {
+          "tag": "p",
+          "text": "Get directions ↗",
+          "href": "https://www.google.com/maps/dir/?api=1&destination=Carlton%20Towers%2C%201%20Old%20Airport%20Road%2C%20Bangalore%20560008%2C%20India"
+        },
+        {
+          "tag": "p",
+          "text": "Our location"
+        },
+        {
+          "tag": "p",
+          "text": "Carlton Towers, Old Airport Road"
+        }
+      ]
+    }
+  ],
+  "/privacy-policy": [
+    {
+      "title": "How we handle your information.",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "h1",
+          "text": "How we handle your information."
+        },
+        {
+          "tag": "p",
+          "text": "We keep this simple: we collect only what we need, treat client information as confidential, and never sell personal data. Here is how that works in practice."
+        },
+        {
+          "tag": "p",
+          "text": "Last updated28 November 2026"
+        }
+      ]
+    },
+    {
+      "title": "Who we are",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Who we are"
+        },
+        {
+          "tag": "p",
+          "text": "NMP Technology (“NMP”, “we”, “us”) provides technology services and consulting. This policy explains how we handle personal information shared with us through this website and in the course of client engagements."
+        },
+        {
+          "tag": "h2",
+          "text": "Information we collect"
+        },
+        {
+          "tag": "p",
+          "text": "We only collect what we need to respond to you and to deliver our services:"
+        },
+        {
+          "tag": "li",
+          "text": "Details you give us through the contact form or the NMP Assistant chat: your name, work email, the priority you select and your message."
+        },
+        {
+          "tag": "li",
+          "text": "Information shared with us during an engagement, such as business contacts, project documents and system access provided by the client."
+        },
+        {
+          "tag": "li",
+          "text": "Basic technical data needed to keep the site secure, such as IP address and browser type in server logs."
+        },
+        {
+          "tag": "h2",
+          "text": "How we use your information"
+        },
+        {
+          "tag": "p",
+          "text": "We use personal information to reply to enquiries, prepare proposals, deliver and support contracted services, keep our systems secure and meet our legal obligations. We do not use it for automated decisions that significantly affect you, and we do not send marketing without your consent."
+        },
+        {
+          "tag": "h2",
+          "text": "How we handle client information"
+        },
+        {
+          "tag": "p",
+          "text": "Client data is treated as confidential by default and handled under the terms agreed with each client, including any non-disclosure or data processing agreement:"
+        },
+        {
+          "tag": "li",
+          "text": "Access is limited to team members who need it for the engagement."
+        },
+        {
+          "tag": "li",
+          "text": "Client data is used only for the agreed purpose — never to train AI models or for other clients’ work without written permission."
+        },
+        {
+          "tag": "li",
+          "text": "Production data, credentials and system access are handled through secure, client-approved channels."
+        },
+        {
+          "tag": "h2",
+          "text": "When we share information"
+        },
+        {
+          "tag": "p",
+          "text": "We do not sell or rent personal information. We share it only when necessary:"
+        },
+        {
+          "tag": "li",
+          "text": "With trusted service providers (for example hosting, email and collaboration tools) who process it on our behalf under confidentiality obligations."
+        },
+        {
+          "tag": "li",
+          "text": "With third parties a client asks us to work with, within the scope of that engagement."
+        },
+        {
+          "tag": "li",
+          "text": "When required by law, regulation or a valid legal request, or to protect the rights and safety of NMP, our clients or others."
+        },
+        {
+          "tag": "h2",
+          "text": "International transfers"
+        },
+        {
+          "tag": "p",
+          "text": "Our team works from India and Singapore, and some service providers may store data in other countries. Where information moves across borders, we use appropriate contractual and security safeguards to protect it."
+        },
+        {
+          "tag": "h2",
+          "text": "Keeping information secure"
+        },
+        {
+          "tag": "p",
+          "text": "We use reasonable technical and organisational measures to protect information, including encrypted connections, role-based access, strong authentication and regular review of who can access what. No method is completely secure, and we will notify affected clients and authorities of a data breach where the law requires."
+        },
+        {
+          "tag": "h2",
+          "text": "How long we keep it"
+        },
+        {
+          "tag": "p",
+          "text": "We keep enquiry details only as long as needed to respond and follow up. Client data is retained for the duration of the engagement and then returned or securely deleted as agreed in the contract, unless the law requires us to keep it longer."
+        },
+        {
+          "tag": "h2",
+          "text": "Cookies and browser storage"
+        },
+        {
+          "tag": "p",
+          "text": "This website does not use advertising or tracking cookies. It stores your light/dark theme preference in your browser so the site remembers it, and WordPress may set essential cookies when you sign in. If we add analytics in future, we will update this policy first."
+        },
+        {
+          "tag": "h2",
+          "text": "Your choices and how to contact us"
+        },
+        {
+          "tag": "p",
+          "text": "In line with applicable data protection laws, including India’s Digital Personal Data Protection Act, 2023, you can ask to access, correct or delete your personal information, or withdraw consent you have given. To make a request or ask a question, email connect@nmp.technology or call +91 63649 21997. We may update this policy from time to time; the date at the top shows when it last changed."
+        },
+        {
+          "tag": "p",
+          "text": "Questions about your data?"
+        },
+        {
+          "tag": "h2",
+          "text": "Talk to us directly."
+        },
+        {
+          "tag": "p",
+          "text": "412, Wing A, Carlton Towers, No 1, Old Airport Road, Bangalore - 560008, India"
+        },
+        {
+          "tag": "p",
+          "text": "connect@nmp.technology →",
+          "href": "mailto:connect@nmp.technology?subject=Privacy%20request"
+        },
+        {
+          "tag": "p",
+          "text": "+91 63649 21997 →",
+          "href": "tel:+916364921997"
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "k": [
+        "ai",
+        "agentic",
+        "agent",
+        "llm",
+        "genai",
+        "machine learning",
+        "rag",
+        "chatbot"
+      ],
+      "t": "AI & Agentic Engineering",
+      "a": "We build AI that does real work: LLM integration, retrieval (RAG) over your own knowledge, multi-agent workflows and local or private AI where data must stay in-house. We start from the business outcome, then design, evaluate and run the system in production.",
+      "u": "https://nmp.technology/services/"
+    },
+    {
+      "k": [
+        "product",
+        "app",
+        "web app",
+        "mobile",
+        "software",
+        "custom development",
+        "build"
+      ],
+      "t": "Digital Product Engineering",
+      "a": "From discovery to launch and beyond, we design and engineer web and mobile products (React, .NET, Java, Python, Flutter) that are maintainable, secure and built to scale with your business.",
+      "u": "https://nmp.technology/services/"
+    },
+    {
+      "k": [
+        "cloud",
+        "aws",
+        "azure",
+        "kubernetes",
+        "devops",
+        "devsecops",
+        "infrastructure",
+        "migration to cloud"
+      ],
+      "t": "Cloud Engineering & Transformation",
+      "a": "We plan and deliver cloud migrations, modern platforms on AWS and Azure, Kubernetes, infrastructure as code and DevSecOps, so releases get faster while costs and risk stay under control.",
+      "u": "https://nmp.technology/services/"
+    },
+    {
+      "k": [
+        "data",
+        "analytics",
+        "dashboard",
+        "bi",
+        "warehouse",
+        "pipeline",
+        "insight",
+        "big data"
+      ],
+      "t": "Data Intelligence & Analytics",
+      "a": "We turn scattered data into trusted, timely insight: data pipelines, modern warehouses and lakes, analytics and dashboards, with governance and quality built in.",
+      "u": "https://nmp.technology/services/"
+    },
+    {
+      "k": [
+        "security",
+        "cyber",
+        "secure",
+        "compliance",
+        "trust",
+        "audit",
+        "privacy"
+      ],
+      "t": "Cybersecurity & Digital Trust",
+      "a": "We design security into every layer: secure architecture, application security, identity, compliance readiness and observability, so your systems stay protected as they grow.",
+      "u": "https://nmp.technology/services/"
+    },
+    {
+      "k": [
+        "integration",
+        "api",
+        "erp",
+        "crm",
+        "connect systems",
+        "middleware",
+        "event"
+      ],
+      "t": "Enterprise Integration Engineering",
+      "a": "We connect ERP, CRM and line-of-business systems through secure APIs and event-driven flows, removing manual handoffs and giving teams one reliable picture of the business.",
+      "u": "https://nmp.technology/services/"
+    },
+    {
+      "k": [
+        "consult",
+        "strategy",
+        "advisory",
+        "roadmap",
+        "transformation",
+        "digital strategy"
+      ],
+      "t": "Consulting & Strategic Advisory",
+      "a": "Our consultants help with business and strategic advisory, digital and technology strategy, business transformation and AI strategy, combining board-level perspective with the engineering depth to make recommendations real.",
+      "u": "https://nmp.technology/consulting/"
+    },
+    {
+      "k": [
+        "industry",
+        "industries",
+        "manufacturing",
+        "retail",
+        "hospitality",
+        "hotel",
+        "restaurant",
+        "cafe",
+        "food",
+        "edtech",
+        "healthcare",
+        "iot",
+        "sector"
+      ],
+      "t": "Industries we serve",
+      "a": "We work across Hospitality (hotels, resorts and restaurants), EdTech, IoT, Retail & Consumer, Healthcare, Big Data, Data Migration and Manufacturing, bringing context that helps us recognise constraints faster.",
+      "u": "https://nmp.technology/consulting/#industries"
+    },
+    {
+      "k": [
+        "technology",
+        "stack",
+        "tools",
+        "tech stack",
+        "framework",
+        "language",
+        ".net",
+        "java",
+        "python",
+        "react"
+      ],
+      "t": "Technology ecosystem",
+      "a": "Our stack spans application engineering (C#/.NET, Java/Spring Boot, Python, TypeScript, React/Next.js, Flutter), AI (LLMs, RAG, vector search, agents), cloud (AWS/Azure, Kubernetes, IaC) and data & integration (pipelines, APIs, event-driven systems). We choose tools to fit the problem.",
+      "u": "https://nmp.technology/technology/"
+    },
+    {
+      "k": [
+        "process",
+        "how do you work",
+        "approach",
+        "engagement",
+        "start",
+        "methodology",
+        "agile"
+      ],
+      "t": "How we work",
+      "a": "Every engagement follows four steps: Discover & Strategize, Architect & Design, Engineer & Deliver, then Optimize & Evolve. It usually begins with a short discovery call to understand goals and constraints.",
+      "u": "https://nmp.technology/services/"
+    }
+  ]
+}

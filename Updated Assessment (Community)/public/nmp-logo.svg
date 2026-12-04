@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 44" width="212" height="44" role="img" aria-label="NMP Technology">
+  <g transform="translate(0 2)">
+    <rect x="2" y="2" width="36" height="36" rx="9.5" fill="#eaf0e3" stroke="#355723" stroke-opacity="0.24" stroke-width="1.5" />
+    <path d="M9.75 27.5V12.5L19.75 27.5V12.5" fill="none" stroke="#182214" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M24.5 14.5L30.25 20L24.5 25.5" fill="none" stroke="#355723" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="50" y="25" fill="#182214" font-family="Manrope, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6">NMP</text>
+  <text x="51" y="38" fill="#355723" font-family="Manrope, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.8">TECHNOLOGY</text>
+</svg>
